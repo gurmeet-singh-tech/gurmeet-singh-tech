@@ -12,17 +12,15 @@ Web Developer & AI Automation specialist based in Montréal, Canada. I build fas
 - **Custom software** — internal tools, dashboards, APIs and integrations
 - **Data** — spreadsheets to dashboards, cleaning, reporting and data pipelines
 
-## Skills
-
-JavaScript · TypeScript · HTML · CSS · React · Node.js · Python · SQL · REST APIs · Cloudflare Pages/Workers · Git & GitHub · AI/LLM integrations · Automation workflows
-
 ## Live demos
 
-- 🍽️ **Saffron Table** — restaurant website: https://saffron-table-demo.pages.dev
-- 🔧 **Service Pro Canada** — home-services website: https://service-pro-canada.gurmeet56stbg.workers.dev
-- 🏛️ **Studio Vision** — architecture studio website: https://studio-vision-europe.gurmeet56stbg.workers.dev
-- 🎓 **English with Gurmeet** — English-learning platform: https://gurmeet-english.pages.dev
+- 🎨 **Studio Vision** — photography portfolio concept: https://curioworks-studio-demo.pages.dev
+- 🔧 **Service Pro** — home-services booking concept: https://curioworks-service-demo.pages.dev
+- 🍽️ **Saffron Kitchen** — restaurant concept: https://curioworks-restaurant-demo.pages.dev
+- 💡 **CurioWorks Dashboard** — operations dashboard concept: https://curioworks-dashboard-demo.pages.dev
+- 📘 **English with Gurmeet** — learning site: https://gurmeet-english.pages.dev
+- 💳 **Northstar Finance (fictional demo)** — fintech dashboard prototype with invented balances, transactions and insights; not client work, no real financial data: https://curioworks-fintech-demo.pages.dev/
 
 ## Let's connect
 
-See my work and services at https://gurmeet-singh.pages.dev or connect on LinkedIn: https://www.linkedin.com/in/gurmeet-singh-tech
+Open to freelance projects and collaborations. Reach me via LinkedIn or my website above.
